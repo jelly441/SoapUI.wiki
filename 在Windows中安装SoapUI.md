@@ -4,6 +4,7 @@
 ![](https://www.soapui.org/soapui/media/images/stories/Getting_Started/installing/win-setup-wizard-prepare-installation_new.png)
 
 你可以看到开始界面。
+
 ![](https://www.soapui.org/soapui/media/images/stories/Getting_Started/installing/win-setup-wizard-start_new.png)
 
 点击【下一步】继续，你将被要求接受我们的许可协议
@@ -25,6 +26,7 @@
 ![](https://www.soapui.org/soapui/media/images/stories/Getting_Started/installing/win-setup-wizard-select-start-menu_new.png)
 
 你是否喜欢添加桌面图标。
+
 ![](https://www.soapui.org/soapui/media/images/stories/Getting_Started/installing/win-setup-wizard-create-desktop-icon_new.png)
 
 最后，点击下一步，开始安装。
