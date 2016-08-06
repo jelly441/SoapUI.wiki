@@ -1,4 +1,3 @@
-原文地址：https://www.soapui.org/getting-started/installing-soapui/installing-on-windows.html
 
 一旦下载安装包，安装相当的简单，双击安装程序，就开始启动安装。
 ![](https://www.soapui.org/soapui/media/images/stories/Getting_Started/installing/win-setup-wizard-prepare-installation_new.png)
@@ -36,3 +35,5 @@
 ![](https://www.soapui.org/soapui/media/images/stories/Getting_Started/installing/win-setup-wizard-installation-finished_new.png)
 
 你现在可以使用SoapUI.
+
+原文地址：https://www.soapui.org/getting-started/installing-soapui/installing-on-windows.html
