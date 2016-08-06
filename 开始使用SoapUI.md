@@ -1,4 +1,3 @@
-原文地址：https://www.soapui.org/getting-started/introduction.html
 
 # What is SoapUI?
 SoapUI is a tool for testing Web Services; these can be the SOAP Web Services as well RESTful Web Services or HTTP based services. SoapUI is an Open Source and completely free tool with a commercial companion -SoapUI NG Pro- that has extra functionality for companies with mission critical Web Services.
@@ -33,3 +32,5 @@ If you are installing with the installer or the standalone distributions, the JR
 
 SoapUI是基于JAVA语言，因此他运行很多操作系统，我们在几个Windows版本中运行，也可以在Mac和多个Linux语言。SoapUI需要1.6以上的JRE(Java运行环境)版本，建议至少1G的内存，大约100M的磁盘空间。
 如果你正在使用安装程序安装或独立分布在安装，包括JRE在你的系统中不需要，否则确保他已经安装及JAVA_HOME环境变量已经正确设置。
+
+原文地址：https://www.soapui.org/getting-started/introduction.html
