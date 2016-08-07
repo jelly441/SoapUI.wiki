@@ -34,4 +34,63 @@
 你现在可以使用SoapUI.
 
 # 2. Installation problems
+1. 如果你安装的SoapUI在Mac中没有响应时，尝试下面的步骤去解决这个问题：
+在soapui-settings.xml文件中加上或更新下面的内容：
+<con:setting id="UISettings@disable-browser">true</con:setting>
+2. 如果还是不工作，启动SoapUI Pro，添加下面的参数到命令行中：
+-Dsoapui.jxbrowser.disable=true
+3. 另外你可以导航到SoapUI*.app，做"Show Package Info"(从弹出菜单)。
+然后你可以看到内容目录。打开Info.plist文件进行编辑，在这里你可以添加：
+<key>soapui.jxbrowser.disable</key>
+<string>true</string>
+4. 我们也看到一些问题，SoapUI在Mac安装时GateKeeper是有效的。因此排除冲突的可能，关闭GateKeeper并尝试启动SoapUI
 
+此外，如果你想改变SoapUI或SoapUI Pro中的外观看起来更像 一台Mac应用程序，更改以下设置：
+1. 打开File > Preferences > UI Settings选项卡
+2. 勾选"Use native look & feel"
+3. 重启SoapUI Pro
+
+# Install from zip file
+从Zip文件中安装，你需要zip文件版本。
+
+![](https://www.soapui.org/soapui/media/images/soapuios/install/mac/zip/download.png)
+
+* 点击Mac OS X (不包括Java)去下载
+* 打开下载的压缩包(如果它不是自动完成)
+* 打开SoapUI目录
+* 打开bin目录
+* 找到soapui.sh文件
+
+![](https://www.soapui.org/soapui/media/images/soapuios/install/mac/zip/sh.png)
+
+* 重命名文件为soapui.command
+
+![](https://www.soapui.org/soapui/media/images/soapuios/install/mac/zip/command.png)
+
+* 双击soapui.command去运行soapUI
+
+# Install Java
+最有可能你要使用zip文件安装，是因为你已经安装了Java。
+如果你没有的话，你要被要求安装Java:
+
+![](https://www.soapui.org/soapui/media/images/soapuios/install/mac/zip/01_prompt.png)
+
+* 点击安装
+你将被接受许可协议：
+
+![](https://www.soapui.org/soapui/media/images/soapuios/install/mac/zip/02_agreement.png)
+
+* 点击【同意】
+下载Java包
+
+![](https://www.soapui.org/soapui/media/images/soapuios/install/mac/zip/03_download.png)
+
+下载完成后，自动开始安装
+
+![](https://www.soapui.org/soapui/media/images/soapuios/install/mac/zip/04_install.png)
+
+安装完成后，你可以关闭安装
+
+![](https://www.soapui.org/soapui/media/images/soapuios/install/mac/zip/05_installed.png)
+
+点击【OK】
